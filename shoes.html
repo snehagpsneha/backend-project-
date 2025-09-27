@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>shoes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    header {
+      background-color: #4CAF50;
+      padding: 20px;
+      color: white;
+      text-align: center;
+    }
+
+    .product {
+      display: flex;
+      justify-content: center;
+      padding: 20px;
+      gap: 20px;
+    }
+
+    .product img {
+      width: 300px;
+      height: auto;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    }
+
+    .product-info {
+      max-width: 500px;
+      text-align: left;
+    }
+
+    .product-info h2 {
+      font-size: 2em;
+      margin-bottom: 10px;
+    }
+
+    .price {
+      font-size: 1.5em;
+      color: green;
+      margin-bottom: 20px;
+    }
+
+    .product-details {
+      margin-bottom: 20px;
+    }
+
+    .product-details h3 {
+      margin-top: 10px;
+    }
+
+    .product-details ul {
+      list-style-type: none;
+      padding: 0;
+    }
+
+    .product-details li {
+      margin-bottom: 5px;
+    }
+
+    .product-button {
+      background-color: #4CAF50;
+      color: white;
+      padding: 12px 25px;
+      border: none;
+      font-size: 1em;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    .product-button:hover {
+      background-color: #45a049;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .gallery img {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+
+    .product-description {
+      margin-top: 30px;
+      text-align: left;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>shoes</h1>
+  </header>
+
+  <section class="product">
+    <!-- Main Product Image -->
+    <div class="product-img">
+      <img src="https://www.shutterstock.com/image-photo/studio-photo-retro-style-pair-260nw-2449689647.jpg" alt="shoes">
+    </div>
+
+    <div class="product-info">
+      <h2>shoes</h2>
+      <p class="price">$129</p>
+      <button class="product-button">Add to Cart</button>
+
+      <div class="product-details">
+        <h3>Key Features:</h3>
+        <ul>
+          <li>6.5-inch Full HD+ AMOLED Display</li>
+          <li>12 MP Dual Rear Camera & 8 MP Front Camera</li>
+          <li>Snapdragon 855 Processor</li>
+          <li>6 GB RAM, 128 GB Storage</li>
+          <li>4000mAh Battery with Fast Charging (30W)</li>
+          <li>In-display Fingerprint Sensor</li>
+          <li>IP68 Waterproof Rating</li>
+          <li>Android 10 OS</li>
+        </ul>
+      </div>
+
+      <div class="product-description">
+        <h3>Product Description:</h3>
+        <p>The XYZ Smartphone 1000 is designed for those who demand premium performance and cutting-edge technology. Its 6.5-inch AMOLED display offers rich colors and deep contrasts, making it perfect for watching videos and gaming. The phone’s dual rear camera setup captures sharp and vibrant photos, while the fast-charging feature ensures you're always ready to go. With its sleek design, high-performance specs, and water-resistant build, the XYZ Smartphone 1000 offers the ultimate experience.</p>
+      </div>
+
+      <!-- Gallery Images -->
+      <div class="gallery">
+        <img src="https://www.shutterstock.com/image-photo/studio-photo-retro-style-pair-260nw-2449689647.jpg" alt="Camera">
+        <img src="https://www.shutterstock.com/image-photo/studio-photo-retro-style-pair-260nw-2449689647.jpg" alt="Fingerprint Sensor">
+        <img src="https://www.shutterstock.com/image-photo/studio-photo-retro-style-pair-260nw-2449689647.jpg" alt="Waterproof">
+      </div>
+    </div>
+  </section>
+
+</body>
+
+</html>
